@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { Photo } from "@/components/Photo";
 import { Reveal } from "@/components/Reveal";
 import { projects } from "@/data/projects";
 
@@ -17,14 +17,15 @@ export default function HomePage() {
   return (
     <div>
       <section className="relative min-h-[100svh] overflow-hidden">
-        <Image
+        <Photo
           src={hero.images[0].src}
           alt={hero.images[0].alt}
           width={hero.images[0].width}
           height={hero.images[0].height}
           priority
+          cover
           sizes="100vw"
-          className="drift absolute inset-0 h-full w-full object-cover"
+          className="drift"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/55 to-background/10" />
         <div className="relative flex min-h-[100svh] flex-col justify-end px-5 pt-28 pb-16 sm:px-8">
@@ -69,13 +70,15 @@ export default function HomePage() {
                 <Reveal>
                   <Link href={`/projects/${project.slug}`} className="group block overflow-hidden">
                     <div className="overflow-hidden">
-                      <Image
+                      <Photo
                         src={cover.src}
                         alt={cover.alt}
                         width={cover.width}
                         height={cover.height}
+                        priority={index === 0}
+                        crop
                         sizes="(min-width: 768px) 50vw, 100vw"
-                        className="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105"
+                        className="transition duration-700 group-hover:scale-105"
                       />
                     </div>
                     <div className="mt-4 flex items-end justify-between gap-4">

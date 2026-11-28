@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import { Photo } from "@/components/Photo";
 import { FacebookIcon } from "@/components/social_media_icon/facebook";
 import { InstagramIcon } from "@/components/social_media_icon/instagram";
 import { LinkedInIcon } from "@/components/social_media_icon/linkedin";
@@ -25,14 +25,13 @@ export default function AboutPage() {
       </h1>
       <section className="mt-12 grid grid-cols-1 items-start gap-8 sm:grid-cols-[240px_1fr] lg:grid-cols-[300px_1fr]">
         <figure>
-          <Image
+          <Photo
             src="/founder-arvind-kulkarni.webp"
             alt="Arvind Kulkarni, founder, in the studio"
             width={780}
             height={1108}
             priority
             sizes="(min-width: 1024px) 300px, (min-width: 640px) 240px, 100vw"
-            className="h-auto w-full"
           />
           <figcaption className="mt-3 text-sm text-muted">Arvind Kulkarni, Founder</figcaption>
         </figure>

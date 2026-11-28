@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { Photo } from "@/components/Photo";
 import { Reveal } from "@/components/Reveal";
 import { projects } from "@/data/projects";
 
@@ -25,14 +25,15 @@ export default function ProjectsPage() {
               <Reveal>
                 <Link href={`/projects/${project.slug}`} className="group block">
                   <div className="overflow-hidden">
-                    <Image
+                    <Photo
                       src={cover.src}
                       alt={cover.alt}
                       width={cover.width}
                       height={cover.height}
                       priority={index < 2}
+                      crop
                       sizes="(min-width: 640px) 50vw, 100vw"
-                      className="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105"
+                      className="transition duration-700 group-hover:scale-105"
                     />
                   </div>
                   <div className="p-5">

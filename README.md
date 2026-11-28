@@ -40,6 +40,7 @@ Open http://localhost:3000. `/` redirects to `/home`. If that port is taken, Nex
 - `src/components/WhatsAppButton.tsx` opens `https://wa.me/918511274216`.
 - `src/components/social_media_icon/` has the Instagram, Facebook, and LinkedIn SVGs.
 - `src/components/Reveal.tsx` fades sections in as they enter the screen. Motion is removed when the visitor prefers reduced motion.
+- `src/components/Photo.tsx` reserves each photo’s box before the file arrives, shows a spinner until it loads, and lazy-loads photos that are not the first ones on screen. Cards and the home features stay 4:3. The home hero fills its section. Detail photos keep their own shape on phones and crop to 4:3 from `md`.
 
 ## Data
 
@@ -51,7 +52,7 @@ Open http://localhost:3000. `/` redirects to `/home`. If that port is taken, Nex
 
 ```text
 src/app/                 routes, layout, global CSS
-src/components/          navbar, footer, logo, WhatsApp, reveal
+src/components/          navbar, footer, logo, photo frame, WhatsApp, reveal
 src/components/social_media_icon/  brand SVG marks
 src/data/                projects and studio details
 public/<project-slug>/   sample photographs

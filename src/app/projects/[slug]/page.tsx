@@ -1,5 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
+import { Photo } from "@/components/Photo";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
@@ -48,15 +48,15 @@ async function ProjectContent({ params }: { params: Promise<{ slug: string }> })
       <p className="mt-6 max-w-2xl text-base leading-7">{project.description}</p>
       <ul className="mt-10 grid grid-cols-1 gap-3 md:grid-cols-2 md:gap-4">
         {project.images.map((image, index) => (
-          <li key={image.src} className="overflow-hidden bg-[#141414] md:relative md:aspect-[4/3]">
-            <Image
+          <li key={image.src} className="overflow-hidden bg-[#141414]">
+            <Photo
               src={image.src}
               alt={image.alt}
               width={image.width}
               height={image.height}
               priority={index === 0}
+              tile
               sizes="(min-width: 768px) 50vw, 100vw"
-              className="h-auto w-full md:absolute md:inset-0 md:h-full md:w-full md:object-cover"
             />
           </li>
         ))}
