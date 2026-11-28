@@ -37,7 +37,7 @@ Open http://localhost:3000. `/` redirects to `/home`. If that port is taken, Nex
 - `src/components/Navbar.tsx` is the client navbar. Home, Projects, Services, About. Below `md`, they sit in a hamburger menu.
 - `src/components/Footer.tsx` holds the address, phone, email, and social marks.
 - `src/components/Logo.tsx` is the SVG mark.
-- `src/components/WhatsAppButton.tsx` opens `https://wa.me/918511274216`.
+- `src/components/WhatsAppButton.tsx` opens `https://wa.me/918511274216` with a pre-filled message for the current page: home, the open project, services, the studio visit, or the project list.
 - `src/components/social_media_icon/` has the Instagram, Facebook, and LinkedIn SVGs.
 - `src/components/Reveal.tsx` fades sections in as they enter the screen. Motion is removed when the visitor prefers reduced motion.
 - `src/components/Photo.tsx` reserves each photo’s box before the file arrives, shows a spinner until it loads, and lazy-loads photos that are not the first ones on screen. Cards and the home features stay 4:3. The home hero fills its section. Detail photos keep their own shape on phones and crop to 4:3 from `md`.
