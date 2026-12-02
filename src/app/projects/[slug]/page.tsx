@@ -38,7 +38,7 @@ async function ProjectContent({ params }: { params: Promise<{ slug: string }> })
   if (!project) notFound();
 
   return (
-    <article className="mx-auto w-full max-w-6xl px-5 pt-28 pb-10">
+    <article className="mx-auto w-full max-w-6xl px-5 pt-8 pb-10 sm:pt-10">
       <Link href="/projects" className="text-sm text-muted">
         All projects
       </Link>
@@ -48,7 +48,7 @@ async function ProjectContent({ params }: { params: Promise<{ slug: string }> })
       <p className="mt-6 max-w-2xl text-base leading-7">{project.description}</p>
       <ul className="mt-10 grid grid-cols-1 gap-3 md:grid-cols-2 md:gap-4">
         {project.images.map((image, index) => (
-          <li key={image.src} className="overflow-hidden bg-[#141414]">
+          <li key={image.src} className="overflow-hidden bg-[#24201b]">
             <Photo
               src={image.src}
               alt={image.alt}

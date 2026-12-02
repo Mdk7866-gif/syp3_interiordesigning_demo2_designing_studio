@@ -28,7 +28,7 @@ export default function HomePage() {
           className="drift"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/55 to-background/10" />
-        <div className="relative flex min-h-[100svh] flex-col justify-end px-5 pt-32 pb-20 sm:px-8 sm:pb-24">
+        <div className="relative z-20 flex min-h-[calc(100svh-4.5rem)] flex-col justify-end px-5 pt-20 pb-16 sm:px-8 sm:pb-20">
           <p className="rise text-xs tracking-[0.35em] text-accent uppercase">Pune interior studio</p>
           <h1 className="rise mt-4 max-w-4xl font-display text-5xl leading-[1.08] font-extrabold tracking-tight sm:text-7xl lg:text-8xl">
             Rooms that

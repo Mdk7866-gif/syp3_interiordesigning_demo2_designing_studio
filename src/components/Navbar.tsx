@@ -24,14 +24,14 @@ export function Navbar() {
   const close = () => setOpen(false);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-40">
-      <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-5 py-4">
-        <div className="bg-background/70 px-2 py-1 backdrop-blur-md">
+    <header className="sticky top-0 z-40 w-full border-b border-line bg-background/90 shadow-[0_8px_24px_rgba(0,0,0,0.16)] backdrop-blur-xl">
+      <div className="mx-auto flex min-h-[4.5rem] w-full max-w-6xl items-center justify-between px-5 py-3">
+        <div className="px-2 py-1">
           <Link href="/home" aria-label="Designing Studio, home" onClick={close}>
             <Logo />
           </Link>
         </div>
-        <nav aria-label="Primary" className="hidden bg-background/70 px-4 py-3 backdrop-blur-md md:block">
+        <nav aria-label="Primary" className="hidden px-4 py-3 md:block">
           <ul className="flex gap-7">
             {links.map((link) => {
               const active = isActive(pathname, link.href);
@@ -40,7 +40,7 @@ export function Navbar() {
                   <Link
                     href={link.href}
                     aria-current={active ? "page" : undefined}
-                    className={`text-sm tracking-wide ${active ? "text-accent" : "text-foreground"}`}
+                    className={`rounded-sm text-sm tracking-wide transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent ${active ? "text-accent" : "text-foreground"}`}
                   >
                     {link.label}
                   </Link>

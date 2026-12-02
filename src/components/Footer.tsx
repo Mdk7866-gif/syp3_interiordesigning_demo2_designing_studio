@@ -19,7 +19,7 @@ const icons = {
 
 export function Footer() {
   return (
-    <footer className="mt-20 border-t border-line bg-[#050505] pb-24">
+    <footer className="mt-20 border-t border-line bg-[#100e0c] pb-24">
       <div className="mx-auto grid w-full max-w-6xl gap-10 px-5 py-12 sm:grid-cols-2 lg:grid-cols-3">
         <div>
           <p className="font-display text-3xl">Designing Studio</p>
