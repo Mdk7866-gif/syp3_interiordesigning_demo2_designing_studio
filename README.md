@@ -1,5 +1,9 @@
 # Designing Studio
 
+## Live website
+
+[https://syp3interiordesigningdemo2designing.vercel.app](https://syp3interiordesigningdemo2designing.vercel.app)
+
 Animated interior-design demo. It reuses the sample projects, photographs, founder portrait, and contact details from the Mahapragya Architects demo. The look is darker and more kinetic than that site.
 
 Read `somecontextaboutnextjs.md` with this file. This README wins when they disagree about this project.
