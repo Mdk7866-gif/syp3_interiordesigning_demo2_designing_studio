@@ -31,7 +31,7 @@ export default function ServicesPage() {
   return (
     <div className="mx-auto w-full max-w-6xl px-5 pt-28 pb-10">
       <p className="rise text-xs tracking-[0.28em] text-accent uppercase">Offer</p>
-      <h1 className="rise mt-3 font-display text-5xl tracking-tight sm:text-7xl">Services</h1>
+      <h1 className="rise mt-3 font-display text-4xl leading-tight tracking-tight sm:text-6xl lg:text-7xl">Services</h1>
       <p className="rise mt-4 max-w-xl text-base leading-7 text-muted">
         Sample services for this demo. The studio hours are {studio.hours}.
       </p>
@@ -42,7 +42,7 @@ export default function ServicesPage() {
               <div className="grid gap-3 py-8 sm:grid-cols-[6rem_1fr] sm:items-baseline">
                 <span className="font-display text-3xl text-accent">0{index + 1}</span>
                 <div>
-                  <h2 className="font-display text-4xl">{service.title}</h2>
+                  <h2 className="font-display text-3xl leading-tight sm:text-4xl">{service.title}</h2>
                   <p className="mt-3 max-w-xl text-sm leading-6 text-muted">{service.text}</p>
                 </div>
               </div>

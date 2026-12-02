@@ -20,7 +20,7 @@ export default function AboutPage() {
   return (
     <div className="mx-auto w-full max-w-6xl px-5 pt-28 pb-10">
       <p className="rise text-xs tracking-[0.28em] text-accent uppercase">Studio</p>
-      <h1 className="rise mt-3 max-w-3xl font-display text-5xl tracking-tight sm:text-7xl">
+      <h1 className="rise mt-3 max-w-3xl font-display text-4xl leading-tight tracking-tight sm:text-6xl lg:text-7xl">
         Built in Pune. Shown here in motion.
       </h1>
       <section className="mt-12 grid grid-cols-1 items-start gap-8 sm:grid-cols-[240px_1fr] lg:grid-cols-[300px_1fr]">

@@ -43,7 +43,7 @@ async function ProjectContent({ params }: { params: Promise<{ slug: string }> })
         All projects
       </Link>
       <p className="rise mt-6 text-xs tracking-[0.28em] text-accent uppercase">{project.category}</p>
-      <h1 className="rise mt-3 font-display text-5xl tracking-tight sm:text-7xl">{project.name}</h1>
+      <h1 className="rise mt-3 max-w-4xl break-words font-display text-4xl leading-tight tracking-tight sm:text-6xl lg:text-7xl">{project.name}</h1>
       {project.size ? <p className="mt-4 text-sm text-muted">{project.size}</p> : null}
       <p className="mt-6 max-w-2xl text-base leading-7">{project.description}</p>
       <ul className="mt-10 grid grid-cols-1 gap-3 md:grid-cols-2 md:gap-4">

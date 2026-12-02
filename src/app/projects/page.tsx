@@ -13,7 +13,7 @@ export default function ProjectsPage() {
   return (
     <div className="mx-auto w-full max-w-6xl px-5 pt-28 pb-10">
       <p className="rise text-xs tracking-[0.28em] text-accent uppercase">Portfolio</p>
-      <h1 className="rise mt-3 font-display text-5xl tracking-tight sm:text-7xl">Projects</h1>
+      <h1 className="rise mt-3 font-display text-4xl leading-tight tracking-tight sm:text-6xl lg:text-7xl">Projects</h1>
       <p className="rise mt-4 max-w-xl text-base leading-7 text-muted">
         The same sample homes, framed so each one stands apart.
       </p>

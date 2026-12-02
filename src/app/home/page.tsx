@@ -28,9 +28,9 @@ export default function HomePage() {
           className="drift"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/55 to-background/10" />
-        <div className="relative flex min-h-[100svh] flex-col justify-end px-5 pt-28 pb-16 sm:px-8">
+        <div className="relative flex min-h-[100svh] flex-col justify-end px-5 pt-32 pb-20 sm:px-8 sm:pb-24">
           <p className="rise text-xs tracking-[0.35em] text-accent uppercase">Pune interior studio</p>
-          <h1 className="rise mt-4 max-w-4xl font-display text-6xl leading-[0.88] font-extrabold tracking-tight sm:text-8xl">
+          <h1 className="rise mt-4 max-w-4xl font-display text-5xl leading-[1.08] font-extrabold tracking-tight sm:text-7xl lg:text-8xl">
             Rooms that
             <span className="block">move with you.</span>
           </h1>
@@ -60,7 +60,7 @@ export default function HomePage() {
       <section className="mx-auto w-full max-w-6xl px-5 py-16 sm:py-20">
         <Reveal>
           <p className="text-xs tracking-[0.28em] text-accent uppercase">Selected</p>
-          <h2 className="mt-3 font-display text-4xl tracking-tight sm:text-6xl">Four rooms to start.</h2>
+          <h2 className="mt-3 font-display text-4xl leading-tight tracking-tight sm:text-6xl">Four rooms to start.</h2>
         </Reveal>
         <ul className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
           {featured.map((project, index) => {
