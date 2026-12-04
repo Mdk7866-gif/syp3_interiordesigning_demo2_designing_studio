@@ -51,12 +51,12 @@ export function Navbar() {
         </nav>
         <button
           type="button"
-          className="inline-flex h-11 w-11 items-center justify-center bg-background/80 text-foreground md:hidden"
+          className="inline-flex h-11 items-center justify-center gap-2 bg-background/80 px-3 text-foreground md:hidden"
           aria-expanded={open}
           aria-controls="mobile-menu"
           onClick={() => setOpen((value) => !value)}
         >
-          <span className="sr-only">{open ? "Close menu" : "Open menu"}</span>
+          <span className="text-sm font-medium">{open ? "Close" : "Menu"}</span>
           {open ? (
             <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
               <path d="M6 6l12 12M18 6L6 18" />
